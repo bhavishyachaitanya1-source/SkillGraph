@@ -1,0 +1,163 @@
+
+.my-skill-graph-page {
+  width: 100%;
+  max-width: 1440px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 30px 36px 60px;
+  box-sizing: border-box;
+  color: #202938;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.msg-header {
+  margin-bottom: 28px;
+}
+
+.msg-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #087e8b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.msg-header h1 {
+  margin: 0;
+  color: #172b4d;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.msg-header p {
+  margin-top: 9px;
+  color: #697586;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.msg-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.msg-summary-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e5eaf0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(30, 50, 70, 0.04);
+}
+
+.msg-summary-card span {
+  color: #697586;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.msg-summary-card strong {
+  color: #172b4d;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.msg-graph-panel {
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e5eaf0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(30, 50, 70, 0.04);
+}
+
+.msg-panel-heading {
+  margin-bottom: 18px;
+}
+
+.msg-panel-heading h2 {
+  margin: 0;
+  color: #172b4d;
+  font-size: 19px;
+}
+
+.msg-panel-heading p {
+  margin: 7px 0 0;
+  color: #697586;
+  font-size: 13px;
+}
+
+.msg-graph-canvas {
+  width: 100%;
+  height: 650px;
+  overflow: hidden;
+  border: 1px solid #e5eaf0;
+  border-radius: 9px;
+  background: #f8fafc;
+}
+
+@media (max-width: 900px) {
+  .msg-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .my-skill-graph-page {
+    padding: 24px 18px 40px;
+  }
+}
+
+@media (max-width: 520px) {
+  .msg-summary {
+    grid-template-columns: 1fr;
+  }
+}
+.msg-node-details {
+  margin-top: 20px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e5eaf0;
+  border-radius: 10px;
+  color: #334155;
+}
+
+.msg-node-details h3 {
+  margin: 0 0 14px;
+  color: #172b4d;
+  font-size: 18px;
+}
+
+.msg-node-details p {
+  margin: 10px 0;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.msg-node-details ul {
+  margin: 8px 0;
+  padding-left: 22px;
+}
+
+.msg-node-details li {
+  margin: 5px 0;
+  font-size: 13px;
+}
+
+.msg-node-details button {
+  margin-top: 12px;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 7px;
+  background: #087e8b;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.msg-node-details button:hover {
+  background: #066875;
+}

@@ -1,0 +1,51 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Frontend
+node_modules/
+dist/
+
+# Uploaded resumes and user files
+uploads/
+backend/uploads/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Database backups
+*.sql
+*.dump
+*.bak
+
+# Build artifacts
+*.pt
+
+# Include SkillGraph GNN checkpoints
+!backend/app/services/knowledge_graph/training/artifacts/skillgraph_gnn.pt
+!backend/app/services/knowledge_graph/training/artifacts/skillgraph_gnn_v2.pt
+
+# Temporary backups
+*.backup*
+*.skills-backup
+*.spacing-backup
+*.before_*
+
+# Diagnostic files
+backend/profile-error.txt

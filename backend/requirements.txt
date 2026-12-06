@@ -1,0 +1,15 @@
+fastapi==0.162.5
+uvicorn[standard]==0.54.0
+SQLAlchemy==2.1.8
+psycopg[binary]==3.3.9
+python-dotenv==1.2.4
+pwdlib[argon2]==0.4.2
+PyJWT==2.15.1
+pydantic[email]==2.14.3
+python-multipart==0.0.34
+PyMuPDF==2.2
+python-docx==1.2.0
+scikit-learn==1.9.1
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+torch-geometric==2.8.1

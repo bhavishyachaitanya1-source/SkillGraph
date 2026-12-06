@@ -1,0 +1,144 @@
+
+.settings-page {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 20px;
+}
+
+.settings-header {
+  margin-bottom: 28px;
+}
+
+.settings-header h1 {
+  margin: 0 0 8px;
+  color: #172b4d;
+  font-size: 28px;
+}
+
+.settings-header p {
+  color: #64748b;
+  margin: 0;
+}
+
+.settings-card {
+  background: #fff;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.settings-card h2 {
+  color: #172b4d;
+  font-size: 19px;
+  margin: 0 0 8px;
+}
+
+.settings-description {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0 0 20px;
+}
+
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 360px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.settings-field select {
+  padding: 11px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #fff;
+  color: #172b4d;
+  font: inherit;
+}
+
+.settings-toggle,
+.settings-account-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.settings-toggle:last-child,
+.settings-account-row:last-child {
+  border-bottom: none;
+}
+
+.settings-toggle span {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: #334155;
+}
+
+.settings-toggle small {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.settings-toggle input {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.settings-account-row {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.settings-account-row strong {
+  color: #172b4d;
+}
+
+.settings-save {
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.settings-save:hover {
+  background: #1d4ed8;
+}
+
+.settings-save:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.settings-success {
+  color: #15803d;
+  margin-bottom: 14px;
+}
+
+.settings-error {
+  color: #dc2626;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 600px) {
+  .settings-page {
+    margin: 16px auto;
+    padding: 14px;
+  }
+
+  .settings-card {
+    padding: 18px;
+  }
+}
